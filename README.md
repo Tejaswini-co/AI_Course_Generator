@@ -1,35 +1,87 @@
-#  AI Course Generator & Learning Platform
+# AI Course Generator & Learning Platform
 
-This is a full-stack **Course Creation and Learning Platform** built with **Next.js 14 (App Router)**, **Drizzle ORM**, **PostgreSQL**, **Tailwind CSS**, and **Clerk Authentication**.
+A full-stack learning platform for creating and managing structured programming courses with AI-assisted content generation.
 
-It allows admins or creators to **generate structured programming courses using AI (Gemini API)**, embed **YouTube videos** via the **YouTube Data API**, and manage dynamic course and chapter content with ease.
+## Overview
 
----
+The application combines a Next.js App Router interface, Google Gemini integration, Clerk authentication, and a PostgreSQL data layer managed with Drizzle ORM. Course creators can generate course outlines and content, organize chapters, and enrich learning material with embedded YouTube videos.
 
-## ✨ Features
+## Features
 
-- **Clerk Authentication** for secure user sign-in and session management
-- **AI-Powered Course Creation** using **Gemini API** to generate structured course outlines and content automatically
-- **Dynamic Course & Chapter Management** — add, update, and organize courses and chapters in real-time
-- **Rich Content Editor** — supports plain text, code snippets, and embedded YouTube videos
-- **YouTube Video Integration** via **YouTube Data API** for enhanced learning experience
-- **PostgreSQL** database with **Drizzle ORM** for scalable and type-safe backend
-- **Next.js 14 App Router** for optimized routing, layouts, metadata, and server-side rendering
-- **Tailwind CSS** for clean, responsive, and modern UI
-- Deployed and production-ready project architecture
+- Clerk-based sign-in and session management
+- AI-assisted course and chapter content generation using Google Gemini
+- Course and chapter organization
+- Rich learning content with text, code snippets, and embedded YouTube videos
+- PostgreSQL persistence through Drizzle ORM
+- Responsive interface styled with Tailwind CSS
 
----
+## Technology Stack
 
-## 🛠️ Tech Stack
+| Area | Technologies |
+| --- | --- |
+| Application | Next.js 15, React 19 |
+| Language | JavaScript |
+| Styling and UI | Tailwind CSS, Radix UI |
+| Authentication | Clerk |
+| AI integration | Google Generative AI SDK (Gemini) |
+| Database | PostgreSQL / Neon serverless driver |
+| ORM and schema | Drizzle ORM, Drizzle Kit |
+| Video integration | YouTube embeds |
 
-- **Frontend:** Next.js 14 (App Router), React, Tailwind CSS
-- **Backend:** Next.js API Routes, Drizzle ORM
-- **Database:** PostgreSQL
-- **Authentication:** Clerk.dev
-- **AI Integration:** Google Gemini API
-- **Video Embeds:** YouTube Data API
-- **ORM:** Drizzle (Type-safe, modern PostgreSQL access)
+## Getting Started
 
----
+### Prerequisites
 
+- Node.js and npm
+- A PostgreSQL database (the project includes the Neon serverless PostgreSQL driver)
+- Clerk application credentials
+- Google Gemini API key
+- Any additional API credentials required by the configured YouTube integration
 
+### Install dependencies
+
+```bash
+git clone https://github.com/Tejaswini-co/AI_Course_Generator.git
+cd AI_Course_Generator
+npm install
+```
+
+### Configure environment
+
+Create a local `.env.local` file and add the credentials required by the application. Check the source files for the exact environment-variable names before running the app. Do not commit real API keys, database credentials, or authentication secrets.
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+### Database commands
+
+```bash
+npm run db:push
+npm run db:studio
+```
+
+Use the database push command only after configuring the correct database connection string and reviewing the schema changes.
+
+## Available Scripts
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the Next.js development server |
+| `npm run build` | Build the application |
+| `npm run start` | Start the production server |
+| `npm run db:push` | Push the Drizzle schema to the configured database |
+| `npm run db:studio` | Open Drizzle Studio |
+
+## Project Notes
+
+This repository is a learning and portfolio project. Deployment readiness depends on correctly configuring the external services, environment variables, database, and authentication provider. No production availability or service-level guarantee is implied.
+
+## Author
+
+**G. Tejaswini** — Computer Science and Engineering, NIT Delhi.
+GitHub: [@Tejaswini-co](https://github.com/Tejaswini-co)
